@@ -6,6 +6,7 @@ with [OpenSpec](https://github.com/Fission-AI/OpenSpec)'s structure (living capa
 specs, one folder per change). Four local kits run it on Claude Code or Codex.
 
 For the same workflow with the nemonik context store instead of files, see `sdd-nemonik`.
+For a smaller version with three kits and one change file per change, see `sdd-light`.
 
 ## The kits
 
