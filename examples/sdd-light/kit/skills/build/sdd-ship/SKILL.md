@@ -36,6 +36,9 @@ Read the archived change (not `holdouts.md`) and `git log`, then make every line
   shipped lines older than two weeks; keep its sections and keep it under 100 lines.
 - Bugs: for each bug found in build or review, say why it happened and which check would have
   caught it, and add that check to the living spec as a When/then line.
+- Repeated corrections: a correction that came up before (in `memory.md`, `journal.md` or an earlier
+  review) goes to the human as a Waiting on the human line proposing a lint rule, type or test that
+  catches it, instead of another `memory.md` line.
 - Decisions: is each one in `## Decisions` still right? One that should become a standing rule goes
   to the human as a Waiting on the human line.
 - Specs: read each spec this change touched next to the code; fix the spec where it drifted.

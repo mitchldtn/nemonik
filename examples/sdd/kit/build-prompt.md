@@ -126,7 +126,8 @@ holdouts you never saw, and an independent reviewer.
 change doesn't need.
 
 **Reuse over reinvention.** Prefer an existing library or a pattern already in the codebase over new
-custom code. Custom code for commodity work needs a stated reason.
+custom code. Custom code for commodity work needs a stated reason. Don't copy a workaround (a
+delay, a retry, a special case for one bug) as the pattern to follow; ask.
 
 **Don't optimize or generalize early.** One case is not a rule. Two similar functions are not yet an
 abstraction. Match the response to the evidence.
