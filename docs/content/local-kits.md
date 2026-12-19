@@ -163,6 +163,10 @@ The review masks MCP `env` and `headers` values, but a local kit reads them as w
 :::
 
 :::note
+`sdd-light` is a smaller version of `sdd`: three kits (plan, build and review), one `change.md` per change and no separate code review. Its kits have the same names, so a repo uses one or the other. Get it with `nk example sdd-light`.
+:::
+
+:::note
 Both reviews run with `--yolo`, so they run your tests without permission prompts.
 :::
 
