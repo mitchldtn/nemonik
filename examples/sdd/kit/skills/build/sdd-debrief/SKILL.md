@@ -19,6 +19,9 @@ Scale it: a tier S change gets a short journal entry and passes 2 and 3; tiers M
 - **Bugs:** for each bug found during build or review: how was it found, why did it happen, and which
   scenario would have caught it earlier. Add that scenario to the relevant living spec as a
   `#### Scenario:` if it describes lasting behavior.
+- **Repeated corrections:** a correction that came up before (in `memory.md`, the journal or an
+  earlier review): propose to the human a lint rule, type or test that catches it, instead of
+  another memory entry.
 - **Learnings:** product or codebase gotchas go in the journal; how-we-work lessons go in memory.
 
 ## Pass 2: Invalidate

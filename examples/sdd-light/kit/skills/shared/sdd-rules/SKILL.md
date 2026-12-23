@@ -30,6 +30,7 @@ lists your kit's steps. Do only your kit's job.
   the evidence.
 - Make the smallest change that solves the problem. Take complexity out before you add any.
 - Prefer an existing library or a pattern already in the code over new code.
+- Don't copy a workaround (a delay, a retry, a special case for one bug) as a pattern; ask.
 - One case is not a rule; two similar functions are not yet an abstraction.
 - After three failed fixes, stop, write down what you tried and ask. Stop after two when both rest
   on the same assumption: write it in one sentence and test it first.
